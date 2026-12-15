@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "see-viewer"
+version = "1.0.0"
+description = "A desktop file browser and media viewer built with PySide6"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Steven Hsu", email = "272230183+darknight24342434-hub@users.noreply.github.com" }]
+dependencies = [
+  "PySide6>=6.11.1",
+  "Pillow>=10.4",
+  "Send2Trash>=2.1.0",
+  "rawpy>=0.21; platform_system != 'Windows' or platform_machine == 'AMD64'",
+  "psd-tools>=1.10",
+  "PyMuPDF>=1.24",
+  "opencv-python-headless>=4.10",
+  "pillow-heif>=1.4.0",
+  "numpy>=1.26",
+  "pillow-jxl-plugin>=1.3.8",
+  "imagecodecs>=2026.8.16",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.setuptools.package-data]
+"src.bridge_app" = ["*.qml"]

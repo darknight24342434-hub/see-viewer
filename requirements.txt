@@ -1,0 +1,15 @@
+PySide6>=6.11.1
+Pillow>=10.4
+Send2Trash>=2.1.0
+rawpy>=0.21; platform_system != "Windows" or platform_machine == "AMD64"
+psd-tools>=1.10
+PyMuPDF>=1.24
+opencv-python-headless>=4.10
+# Optional: HEIC/HEIF support (iPhone photos, Canon .hif).
+# formats.py degrades gracefully if this is absent.
+pillow-heif>=1.4.0
+numpy>=1.26
+# Optional: JPEG XL support.
+pillow-jxl-plugin>=1.3.8
+# Optional: EXR, RGBE HDR and JPEG XR support.
+imagecodecs>=2026.8.16
